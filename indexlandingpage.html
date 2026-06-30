@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AssurPro — Solution CRM pour Courtiers en Assurance</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="lang-fr">
+
+<!-- LANGUAGE BAR -->
+<div class="lang-bar">
+  <button class="lang-btn active" onclick="setLang('fr')">🇫🇷 Français</button>
+  <button class="lang-btn" onclick="setLang('en')">🇬🇧 English</button>
+</div>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="logo">
+    <img src="AssurPro-logo.png" alt="AssurPro" class="logo-img" />
+  </div>
+  <ul class="nav-links">
+    <li><a href="#features" class="fr-content">Fonctionnalités</a><a href="#features" class="en-content">Features</a></li>
+    <li><a href="#workflow" class="fr-content">Comment ça marche</a><a href="#workflow" class="en-content">How it works</a></li>
+    <li><a href="#roles" class="fr-content">Rôles</a><a href="#roles" class="en-content">Roles</a></li>
+    <li><a href="#contact" class="nav-cta fr-content">Demander une démo</a><a href="#contact" class="nav-cta en-content">Request a demo</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="fr-content">
+    <div class="hero-badge">✦ CRM Spécialisé Assurance</div>
+    <h1>Pilotez votre cabinet de courtage avec <span>précision et efficacité</span></h1>
+    <p>La solution CRM sur-mesure conçue pour les courtiers en assurance. De la réception du prospect à la signature du contrat — tout en un seul outil.</p>
+    <div class="hero-buttons">
+      <a href="#contact" class="btn-primary">Demander une démonstration</a>
+      <a href="#features" class="btn-outline">Découvrir les fonctionnalités</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="number">17</div><div class="label">Sites partenaires connectés</div></div>
+      <div class="hero-stat"><div class="number">6</div><div class="label">Niveaux de rôles utilisateurs</div></div>
+      <div class="hero-stat"><div class="number">100%</div><div class="label">Sur-mesure courtage</div></div>
+      <div class="hero-stat"><div class="number">360°</div><div class="label">Suivi prospect → contrat</div></div>
+    </div>
+  </div>
+  <div class="en-content">
+    <div class="hero-badge">✦ Insurance-Specialized CRM</div>
+    <h1>Manage your brokerage firm with <span>precision and efficiency</span></h1>
+    <p>The tailor-made CRM solution designed for insurance brokers. From lead reception to contract signing — all in one tool.</p>
+    <div class="hero-buttons">
+      <a href="#contact" class="btn-primary">Request a demonstration</a>
+      <a href="#features" class="btn-outline">Discover features</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="number">17</div><div class="label">Connected partner sites</div></div>
+      <div class="hero-stat"><div class="number">6</div><div class="label">User role levels</div></div>
+      <div class="hero-stat"><div class="number">100%</div><div class="label">Brokerage tailored</div></div>
+      <div class="hero-stat"><div class="number">360°</div><div class="label">Lead to contract tracking</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PAIN POINTS -->
+<section class="section pain">
+  <div class="section-header">
+    <div class="fr-content">
+      <div class="section-tag">Le problème</div>
+      <h2>Les défis quotidiens des courtiers en assurance</h2>
+      <p>Sans outil centralisé, la gestion commerciale devient un frein à la croissance.</p>
+    </div>
+    <div class="en-content">
+      <div class="section-tag">The problem</div>
+      <h2>Daily challenges of insurance brokers</h2>
+      <p>Without a centralized tool, sales management becomes a growth barrier.</p>
+    </div>
+  </div>
+  <div class="pain-grid">
+    <div class="pain-card">
+      <div class="pain-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6M9 8h6M5 6.5A2.5 2.5 0 017.5 4h9A2.5 2.5 0 0119 6.5v13l-3-2-3 2-3-2-3 2v-13z"/></svg></div>
+      <div>
+        <h4 class="fr-content">Prospects éparpillés</h4>
+        <h4 class="en-content">Scattered leads</h4>
+        <p class="fr-content">Données dans des fichiers Excel, emails, post-its — impossible de suivre efficacement.</p>
+        <p class="en-content">Data spread across Excel files, emails, and sticky notes — impossible to track effectively.</p>
+      </div>
+    </div>
+    <div class="pain-card">
+      <div class="pain-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M16 4l4 4-4 4M20 8H8a4 4 0 00-4 4v1m4 7l-4-4 4-4m-4 4h12a4 4 0 004-4v-1"/></svg></div>
+      <div>
+        <h4 class="fr-content">Doublons coûteux</h4>
+        <h4 class="en-content">Costly duplicates</h4>
+        <p class="fr-content">Plusieurs commerciaux contactent le même prospect, nuisant à l'image du cabinet.</p>
+        <p class="en-content">Multiple salespeople contact the same lead, damaging the firm's reputation.</p>
+      </div>
+    </div>
+    <div class="pain-card">
+      <div class="pain-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l-2.5 2.5M12 21a9 9 0 100-18 9 9 0 000 18z"/></svg></div>
+      <div>
+        <h4 class="fr-content">Relances oubliées</h4>
+        <h4 class="en-content">Missed follow-ups</h4>
+        <p class="fr-content">Sans rappels automatiques, des prospects chauds se perdent faute de suivi.</p>
+        <p class="en-content">Without automatic reminders, hot leads are lost due to lack of follow-up.</p>
+      </div>
+    </div>
+    <div class="pain-card">
+      <div class="pain-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3 3v18h18M7 16l4-4 3 3 5-6"/></svg></div>
+      <div>
+        <h4 class="fr-content">Pilotage à l'aveugle</h4>
+        <h4 class="en-content">Blind management</h4>
+        <p class="fr-content">Impossible de mesurer le chiffre d'affaires réel par commercial en temps réel.</p>
+        <p class="en-content">Impossible to measure real revenue per salesperson in real time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="section" id="features">
+  <div class="section-header">
+    <div class="fr-content">
+      <div class="section-tag">Fonctionnalités</div>
+      <h2>Tout ce dont votre cabinet a besoin, dans une seule plateforme</h2>
+      <p>Une solution complète pensée pour la réalité opérationnelle des courtiers en assurance.</p>
+    </div>
+    <div class="en-content">
+      <div class="section-tag">Features</div>
+      <h2>Everything your firm needs, in a single platform</h2>
+      <p>A complete solution designed for the operational reality of insurance brokers.</p>
+    </div>
+  </div>
+  <div class="features-grid">
+    <div class="feature-card">
+      <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12h4l2 4h6l2-4h4M5 12V6a2 2 0 012-2h10a2 2 0 012 2v6m-14 6v2a2 2 0 002 2h10a2 2 0 002-2v-2"/></svg></div>
+      <h3 class="fr-content">Réception automatisée des prospects</h3>
+      <h3 class="en-content">Automated lead reception</h3>
+      <p class="fr-content">Connecté à des sites partenaires via API. Les prospects arrivent automatiquement, sans saisie manuelle.</p>
+      <p class="en-content">Connected to  partner sites via API. Leads arrive automatically, without manual entry.</p>
+      <div class="feature-tags">
+        <span class="tag">API REST</span><span class="tag">Multi-sources</span><span class="tag">Temps réel</span>
+      </div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="0.7" fill="currentColor"/></svg></div>
+      <h3 class="fr-content">Affectation intelligente & automatique</h3>
+      <h3 class="en-content">Smart & automatic assignment</h3>
+      <p class="fr-content">Algorithme Round-Robin : chaque prospect est assigné équitablement à l'équipe et au commercial le moins chargé pour son produit.</p>
+      <p class="en-content">Round-Robin algorithm: each lead is fairly assigned to the team and salesperson with the lightest workload for its product.</p>
+      <div class="feature-tags">
+        <span class="tag">Round-Robin</span><span class="tag">Par produit</span><span class="tag">Hiérarchique</span>
+      </div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="10.5" cy="10.5" r="6.5"/><path stroke-linecap="round" d="M21 21l-4.3-4.3"/></svg></div>
+      <h3 class="fr-content">Détection des doublons</h3>
+      <h3 class="en-content">Duplicate detection</h3>
+      <p class="fr-content">Identification instantanée des doublons par téléphone ou email à l'import, évitant les conflits entre commerciaux.</p>
+      <p class="en-content">Instant identification of duplicates by phone or email on import, avoiding conflicts between salespeople.</p>
+      <div class="feature-tags">
+        <span class="tag">Email</span><span class="tag">Téléphone</span><span class="tag">Automatique</span>
+      </div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.4-1.4A2 2 0 0118 14.2V11a6 6 0 10-12 0v3.2a2 2 0 01-.6 1.4L4 17h5m6 0a3 3 0 11-6 0"/></svg></div>
+      <h3 class="fr-content">Suivi des relances commerciales</h3>
+      <h3 class="en-content">Sales follow-up tracking</h3>
+      <p class="fr-content">Statuts détaillés : relancé, non traité, injoignable, en attente. Alertes relances du jour et passées non traitées.</p>
+      <p class="en-content">Detailed statuses: followed up, untreated, unreachable, pending. Alerts for today's and past untreated follow-ups.</p>
+      <div class="feature-tags">
+        <span class="tag">Alertes</span><span class="tag">Historique</span><span class="tag">Statuts</span>
+      </div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M14 3v4a1 1 0 001 1h4M9 13h6m-6 4h6M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8l-5-5z"/></svg></div>
+      <h3 class="fr-content">Génération automatique des contrats</h3>
+      <h3 class="en-content">Automatic contract generation</h3>
+      <p class="fr-content">Transformation prospect → client → contrat en quelques clics. Duplication, avenants et antécédents gérés nativement.</p>
+      <p class="en-content">Lead → client → contract transformation in a few clicks. Duplication, amendments, and history managed natively.</p>
+      <div class="feature-tags">
+        <span class="tag">Avenants</span><span class="tag">Duplication</span><span class="tag">SAV</span>
+      </div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" stroke-linejoin="round" d="M12 7v10m2.5-7.5a2.5 2.5 0 00-2.5-1.5c-1.4 0-2.5.9-2.5 2s1.1 1.8 2.5 2 2.5.9 2.5 2-1.1 2-2.5 2a2.7 2.7 0 01-2.5-1.5"/></svg></div>
+      <h3 class="fr-content">Chiffre d'affaires & paiements</h3>
+      <h3 class="en-content">Revenue & payments</h3>
+      <p class="fr-content">Tableau de bord financier mensuel par commercial. Rapprochement automatique entre paiements déclarés et transactions bancaires.</p>
+      <p class="en-content">Monthly financial dashboard per salesperson. Automatic reconciliation between declared payments and bank transactions.</p>
+      <div class="feature-tags">
+        <span class="tag">Rapprochement</span><span class="tag">Par commercial</span><span class="tag">Encaissements</span>
+      </div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3 3v18h18M8 17V10m4.5 7V6m4.5 11v-8"/></svg></div>
+      <h3 class="fr-content">Statistiques & reporting avancé</h3>
+      <h3 class="en-content">Advanced statistics & reporting</h3>
+      <p class="fr-content">Taux de transformation, performance par équipe/commercial, nature des prospects (VTC, Flotte, Santé…), filtres multi-critères.</p>
+      <p class="en-content">Conversion rates, performance by team/salesperson, lead type (ridesharing, fleet, health…), multi-criteria filters.</p>
+      <div class="feature-tags">
+        <span class="tag">Taux conversion</span><span class="tag">Multi-produits</span><span class="tag">Export</span>
+      </div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h2.5l1.7 4.3-2 1.5a11 11 0 005.2 5.2l1.5-2L18 13.5V16a2 2 0 01-2 2C9.4 18 3 11.6 3 5z"/></svg></div>
+      <h3 class="fr-content">Intégration téléphonie Ringover</h3>
+      <h3 class="en-content">Ringover telephony integration</h3>
+      <p class="fr-content">Historique des appels synchronisé sur chaque fiche prospect. Accès aux enregistrements directement depuis le CRM.</p>
+      <p class="en-content">Call history synchronized on each lead record. Access to recordings directly from the CRM.</p>
+      <div class="feature-tags">
+        <span class="tag">Ringover API</span><span class="tag">Enregistrements</span><span class="tag">Historique</span>
+      </div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-4.5-9.3-9A5.3 5.3 0 0112 6a5.3 5.3 0 019.3 6c-2.3 4.5-9.3 9-9.3 9z"/></svg></div>
+      <h3 class="fr-content">Tarification en temps réel</h3>
+      <h3 class="en-content">Real-time Pricing</h3>
+      <p class="fr-content">Simulation instantanée via l'API Néoliane. Toutes les offres triées par prix, ajout au panier en un clic.</p>
+      <p class="en-content">Instant simulation via Néoliane API. All offers sorted by price, add to cart in one click.</p>
+      <div class="feature-tags">
+        <span class="tag">Néoliane</span><span class="tag">Simulation</span><span class="tag">Santé</span>
+      </div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="11" width="14" height="9" rx="2"/><path stroke-linecap="round" d="M8 11V7a4 4 0 018 0v4"/></svg></div>
+      <h3 class="fr-content">Sécurité & gestion des accès</h3>
+      <h3 class="en-content">Security & access management</h3>
+      <p class="fr-content">6 niveaux de rôles, permissions granulaires, déconnexion de sessions à distance, traçabilité totale de chaque action.</p>
+      <p class="en-content">6 role levels, granular permissions, remote session disconnection, full traceability of every action.</p>
+      <div class="feature-tags">
+        <span class="tag">CSRF</span><span class="tag">Sessions</span><span class="tag">Audit log</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORKFLOW -->
+<section class="section workflow" id="workflow">
+  <div class="section-header">
+    <div class="fr-content">
+      <div class="section-tag">Comment ça marche</div>
+      <h2>Un cycle commercial complet, entièrement maîtrisé</h2>
+      <p>Du premier contact à l'encaissement, chaque étape est tracée et automatisée.</p>
+    </div>
+    <div class="en-content">
+      <div class="section-tag">How it works</div>
+      <h2>A complete sales cycle, fully under control</h2>
+      <p>From first contact to payment collection, every step is tracked and automated.</p>
+    </div>
+  </div>
+  <div class="workflow-steps">
+    <div class="workflow-step">
+      <div class="step-num">1</div>
+      <div class="step-content">
+        <h4 class="fr-content">Réception automatique du prospect</h4>
+        <h4 class="en-content">Automatic lead reception</h4>
+        <p class="fr-content">Le prospect arrive depuis l'un de vos sites partenaires via API, ou est saisi manuellement. Les doublons sont détectés instantanément.</p>
+        <p class="en-content">The lead arrives from one of your  partner sites via API, or is entered manually. Duplicates are detected instantly.</p>
+      </div>
+    </div>
+    <div class="workflow-step">
+      <div class="step-num">2</div>
+      <div class="step-content">
+        <h4 class="fr-content">Affectation intelligente</h4>
+        <h4 class="en-content">Smart assignment</h4>
+        <p class="fr-content">L'algorithme Round-Robin assigne automatiquement le prospect à l'équipe et au commercial le plus disponible pour ce produit.</p>
+        <p class="en-content">The Round-Robin algorithm automatically assigns the lead to the most available team and salesperson for that product.</p>
+      </div>
+    </div>
+    <div class="workflow-step">
+      <div class="step-num">3</div>
+      <div class="step-content">
+        <h4 class="fr-content">Traitement & relances commerciales</h4>
+        <h4 class="en-content">Processing & sales follow-ups</h4>
+        <p class="fr-content">Le commercial dispose de rappels automatiques, d'un historique complet des échanges et de statuts précis pour ne manquer aucune opportunité.</p>
+        <p class="en-content">The salesperson has automatic reminders, a complete history of exchanges, and precise statuses to never miss an opportunity.</p>
+      </div>
+    </div>
+    <div class="workflow-step">
+      <div class="step-num">4</div>
+      <div class="step-content">
+        <h4 class="fr-content">Tarification & génération du contrat</h4>
+        <h4 class="en-content">Pricing & contract generation</h4>
+        <p class="fr-content">Simulation en temps réel via API des compagnies. Sélection de l'offre, transformation en client et génération du contrat en quelques clics.</p>
+        <p class="en-content">Real-time simulation via Néoliane API for health insurance. Select the offer, convert to client, and generate the contract in a few clicks.</p>
+      </div>
+    </div>
+    <div class="workflow-step">
+      <div class="step-num">5</div>
+      <div class="step-content">
+        <h4 class="fr-content">Encaissement & reporting financier</h4>
+        <h4 class="en-content">Payment collection & financial reporting</h4>
+        <p class="fr-content">Rapprochement automatique entre paiements déclarés et relevés bancaires. Tableau de bord mensuel par commercial, par équipe et par produit.</p>
+        <p class="en-content">Automatic reconciliation between declared payments and bank statements. Monthly dashboard per salesperson, per team, and per product.</p>
+      </div>
+    </div>
+    <div class="workflow-step">
+      <div class="step-num">6</div>
+      <div class="step-content">
+        <h4 class="fr-content">Branchement avec les téléphonie cloud</h4>
+        <h4 class="en-content">Integration with cloud telephony</h4>
+        <p class="fr-content">Intégration seamless avec les solutions de téléphonie cloud pour une communication optimale.</p>
+        <p class="en-content">Seamless integration with cloud telephony solutions for optimal communication.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ROLES -->
+<section class="section" id="roles">
+  <div class="section-header">
+    <div class="fr-content">
+      <div class="section-tag">Rôles & Accès</div>
+      <h2>Une hiérarchie claire pour chaque collaborateur</h2>
+      <p>Chaque utilisateur accède uniquement à ce dont il a besoin, avec des permissions finement contrôlées.</p>
+    </div>
+    <div class="en-content">
+      <div class="section-tag">Roles & Access</div>
+      <h2>A clear hierarchy for every collaborator</h2>
+      <p>Each user accesses only what they need, with finely controlled permissions.</p>
+    </div>
+  </div>
+  <div class="roles-grid">
+    <div class="role-card">
+      <div class="role-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l4 3 5-6 5 6 4-3-2 11H5L3 8z"/></svg></div>
+      <h4 class="fr-content">Super Admin</h4>
+      <h4 class="en-content">Super Admin</h4>
+      <p class="fr-content">Accès total à la plateforme, configuration système et gestion globale.</p>
+      <p class="en-content">Full platform access, system configuration and global management.</p>
+    </div>
+    <div class="role-card">
+      <div class="role-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M4 21V7l8-4 8 4v14M9 21v-5h6v5M9 11h1m4 0h1M9 15h1m4 0h1"/></svg></div>
+      <h4 class="fr-content">Directeur</h4>
+      <h4 class="en-content">Director</h4>
+      <p class="fr-content">Vision complète des équipes, reporting global et prise de décision stratégique.</p>
+      <p class="en-content">Complete team overview, global reporting and strategic decision-making.</p>
+    </div>
+    <div class="role-card">
+      <div class="role-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="7" r="3"/><path stroke-linecap="round" stroke-linejoin="round" d="M5 21v-2a5 5 0 015-5h4a5 5 0 015 5v2"/></svg></div>
+      <h4 class="fr-content">Manager</h4>
+      <h4 class="en-content">Manager</h4>
+      <p class="fr-content">Gestion de son équipe, supervision des performances et redistribution des prospects.</p>
+      <p class="en-content">Team management, performance supervision and lead redistribution.</p>
+    </div>
+    <div class="role-card">
+      <div class="role-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="8" width="18" height="11" rx="2"/><path stroke-linecap="round" stroke-linejoin="round" d="M8 8V6a2 2 0 012-2h4a2 2 0 012 2v2M3 13h18"/></svg></div>
+      <h4 class="fr-content">Commercial</h4>
+      <h4 class="en-content">Salesperson</h4>
+      <p class="fr-content">Traitement de ses prospects assignés, relances et suivi contractuel.</p>
+      <p class="en-content">Processing assigned leads, follow-ups and contract tracking.</p>
+    </div>
+    <div class="role-card">
+      <div class="role-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6M9 8h6M5 6.5A2.5 2.5 0 017.5 4h9A2.5 2.5 0 0119 6.5v13l-3-2-3 2-3-2-3 2v-13z"/></svg></div>
+      <h4 class="fr-content">Gestionnaire SAV</h4>
+      <h4 class="en-content">After-sales Manager</h4>
+      <p class="fr-content">Gestion des avenants, résiliations et réclamations clients après-vente.</p>
+      <p class="en-content">Management of amendments, cancellations and post-sales customer claims.</p>
+    </div>
+    <div class="role-card">
+      <div class="role-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="3.5"/><path stroke-linecap="round" stroke-linejoin="round" d="M5 20a7 7 0 0114 0"/></svg></div>
+      <h4 class="fr-content">Téléconsultant</h4>
+      <h4 class="en-content">Teleconsultant</h4>
+      <p class="fr-content">Prise en charge des appels entrants et qualification des prospects chauds.</p>
+      <p class="en-content">Handling inbound calls and qualification of hot leads.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TECH STACK -->
+<section class="section tech">
+  <div class="section-header">
+    <div class="fr-content">
+      <div class="section-tag">Technologies</div>
+      <h2>Construit sur des fondations robustes et éprouvées</h2>
+      <p>Une stack technique moderne garantissant performance, sécurité et évolutivité.</p>
+    </div>
+    <div class="en-content">
+      <div class="section-tag">Technologies</div>
+      <h2>Built on robust and proven foundations</h2>
+      <p>A modern technical stack ensuring performance, security and scalability.</p>
+    </div>
+  </div>
+  <div class="tech-grid">
+    <div class="tech-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="6" width="18" height="12" rx="2"/><path stroke-linecap="round" d="M7 12h.01M12 12h.01M17 12h.01"/></svg> PHP 8 / Symfony 6</div>
+    <div class="tech-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="6" rx="8" ry="3"/><path stroke-linecap="round" d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg> MySQL / Doctrine ORM</div>
+    <div class="tech-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M4 5h16M4 12h16M4 19h10"/></svg> Twig Templates</div>
+    <div class="tech-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13 2L4.5 14.5H11L9 22l9.5-13H12l1-7z"/></svg> API REST intégrée</div>
+    <div class="tech-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h2.5l1.7 4.3-2 1.5a11 11 0 005.2 5.2l1.5-2L18 13.5V16a2 2 0 01-2 2C9.4 18 3 11.6 3 5z"/></svg> Ringover API</div>
+    <div class="tech-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-4.5-9.3-9A5.3 5.3 0 0112 6a5.3 5.3 0 019.3 6c-2.3 4.5-9.3 9-9.3 9z"/></svg> Néoliane API</div>
+    <div class="tech-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="11" width="14" height="9" rx="2"/><path stroke-linecap="round" d="M8 11V7a4 4 0 018 0v4"/></svg> Sessions sécurisées</div>
+    <div class="tech-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3 3v18h18M8 17V10m4.5 7V6m4.5 11v-8"/></svg> Reporting temps réel</div>
+    <div class="tech-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M16 4l4 4-4 4M20 8H8a4 4 0 00-4 4v1m4 7l-4-4 4-4m-4 4h12a4 4 0 004-4v-1"/></svg> Round-Robin Engine</div>
+    <div class="tech-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="7" y="2" width="10" height="20" rx="2"/><path stroke-linecap="round" d="M11 18h2"/></svg> Responsive Design</div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section">
+  <div class="section-header">
+    <div class="fr-content">
+      <div class="section-tag">Témoignages</div>
+      <h2>Ce que disent nos utilisateurs</h2>
+      <p>Les équipes commerciales qui utilisent AssurPro CRM au quotidien.</p>
+    </div>
+    <div class="en-content">
+      <div class="section-tag">Testimonials</div>
+      <h2>What our users say</h2>
+      <p>Sales teams who use AssurPro CRM every day.</p>
+    </div>
+  </div>
+  <div class="trust-grid">
+    <div class="trust-card">
+      <p class="fr-content">"Depuis qu'on utilise AssurPro CRM, les doublons ont disparu et chaque commercial sait exactement quoi faire chaque matin. Un gain de temps considérable."</p>
+      <p class="en-content">"Since using AssurPro CRM, duplicates have disappeared and every salesperson knows exactly what to do each morning. A considerable time saver."</p>
+      <div class="trust-author fr-content">Karim B. <span>— Directeur commercial, Cabinet Maghreb Assurances</span></div>
+      <div class="trust-author en-content">Karim B. <span>— Sales Director, Cabinet Maghreb Assurances</span></div>
+    </div>
+    <div class="trust-card">
+      <p class="fr-content">"La tarification Néoliane intégrée nous fait gagner 20 minutes par devis. On compare toutes les offres en un clic et le contrat part directement."</p>
+      <p class="en-content">"The integrated Néoliane pricing saves us 20 minutes per quote. We compare all offers in one click and the contract goes out directly."</p>
+      <div class="trust-author fr-content">Souad M. <span>— Responsable équipe santé</span></div>
+      <div class="trust-author en-content">Souad M. <span>— Health team manager</span></div>
+    </div>
+    <div class="trust-card">
+      <p class="fr-content">"Le rapprochement bancaire automatique a éliminé les erreurs de comptabilité. Les managers ont enfin une vue claire du chiffre d'affaires réel."</p>
+      <p class="en-content">"Automatic bank reconciliation has eliminated accounting errors. Managers finally have a clear view of actual revenue."</p>
+      <div class="trust-author fr-content">Amine T. <span>— Directeur administratif</span></div>
+      <div class="trust-author en-content">Amine T. <span>— Administrative Director</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="fr-content">
+    <h2>Prêt à transformer votre cabinet de courtage ?</h2>
+    <p>Rejoignez les courtiers qui pilotent leur activité avec précision. Demandez votre démonstration personnalisée dès aujourd'hui.</p>
+    <div class="cta-buttons">
+      <a href="#contact" class="btn-primary">Demander une démo gratuite</a>
+      <a href="mailto:service.informatique@assurpro-assurances.fr" class="btn-outline">Nous contacter</a>
+    </div>
+  </div>
+  <div class="en-content">
+    <h2>Ready to transform your brokerage firm?</h2>
+    <p>Join the brokers who manage their business with precision. Request your personalized demonstration today.</p>
+    <div class="cta-buttons">
+      <a href="#contact" class="btn-primary">Request a free demo</a>
+      <a href="mailto:service.informatique@assurpro-assurances.fr" class="btn-outline">Contact us</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT FORM -->
+<section class="section" id="contact">
+  <div class="section-header">
+    <div class="fr-content">
+      <div class="section-tag">Contact</div>
+      <h2>Demandez votre démonstration</h2>
+      <p>Notre équipe vous recontacte sous 24h pour organiser une démo personnalisée.</p>
+    </div>
+    <div class="en-content">
+      <div class="section-tag">Contact</div>
+      <h2>Request your demonstration</h2>
+      <p>Our team will contact you within 24 hours to arrange a personalized demo.</p>
+    </div>
+  </div>
+  <div class="contact-form-wrap">
+    <form action="mailto:bbechtioui@gmail.com" method="post" enctype="text/plain">
+      <div class="form-grid">
+        <div class="form-group">
+          <label class="fr-content" for="prenom">Prénom *</label>
+          <label class="en-content" for="prenom">First name *</label>
+          <input type="text" id="prenom" name="prenom" required placeholder="Jean" />
+        </div>
+        <div class="form-group">
+          <label class="fr-content" for="nom">Nom *</label>
+          <label class="en-content" for="nom">Last name *</label>
+          <input type="text" id="nom" name="nom" required placeholder="Dupont" />
+        </div>
+        <div class="form-group">
+          <label class="fr-content" for="email">Email professionnel *</label>
+          <label class="en-content" for="email">Professional email *</label>
+          <input type="email" id="email" name="email" required placeholder="jean@cabinet.fr" />
+        </div>
+        <div class="form-group">
+          <label class="fr-content" for="telephone">Téléphone</label>
+          <label class="en-content" for="telephone">Phone</label>
+          <input type="tel" id="telephone" name="telephone" placeholder="+33 6 00 00 00 00" />
+        </div>
+        <div class="form-group full">
+          <label class="fr-content" for="cabinet">Nom du cabinet *</label>
+          <label class="en-content" for="cabinet">Firm name *</label>
+          <input type="text" id="cabinet" name="cabinet" required placeholder="Cabinet Assurances XYZ" />
+        </div>
+        <div class="form-group full">
+          <label class="fr-content" for="taille">Taille de l'équipe</label>
+          <label class="en-content" for="taille">Team size</label>
+          <select id="taille" name="taille">
+            <option class="fr-content" value="">Sélectionner...</option>
+            <option class="en-content" value="">Select...</option>
+            <option value="1-5">1 – 5</option>
+            <option value="6-20">6 – 20</option>
+            <option value="21-50">21 – 50</option>
+            <option value="50+">50+</option>
+          </select>
+        </div>
+        <div class="form-group full">
+          <label class="fr-content" for="message">Message (optionnel)</label>
+          <label class="en-content" for="message">Message (optional)</label>
+          <textarea id="message" name="message" placeholder="Décrivez vos besoins spécifiques..."></textarea>
+        </div>
+      </div>
+      <button type="submit" class="submit-btn">
+        <span class="fr-content">Envoyer ma demande de démonstration</span>
+        <span class="en-content">Send my demonstration request</span>
+      </button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <strong>AssurPro CRM</strong> &mdash;
+  <span class="fr-content">Solution CRM spécialisée pour les courtiers en assurance &mdash; Développé par l'équipe informatique AssurPro Assurances</span>
+  <span class="en-content">Specialized CRM solution for insurance brokers &mdash; Developed by the AssurPro Assurances IT team</span>
+  <br/><br/>
+  <span class="fr-content">Contact : <a href="mailto:service.informatique@assurpro-assurances.fr" style="color:rgba(255,255,255,0.6)">service.informatique@assurpro-assurances.fr</a></span>
+  <span class="en-content">Contact: <a href="mailto:service.informatique@assurpro-assurances.fr" style="color:rgba(255,255,255,0.6)">service.informatique@assurpro-assurances.fr</a></span>
+  <br/><br/>
+  &copy; 2026 AssurPro Assurances. <span class="fr-content">Tous droits réservés.</span><span class="en-content">All rights reserved.</span>
+</footer>
+
+<script>
+  function setLang(lang) {
+    document.body.className = 'lang-' + lang;
+    document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
+    event.target.classList.add('active');
+  }
+</script>
+
+</body>
+</html>
