@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.crmassur.fr/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://www.crmassur.fr/img/crm-courtier-assurance-pipeline-prospects.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.crmassur.fr/img/crm-assurance-gestion-clients-contrats.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.crmassur.fr/img/crm-courtage-suivi-chiffre-affaires.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.crmassur.fr/img/crm-assurance-distribution-leads-round-robin.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.crmassur.fr/img/crm-cabinet-courtage-roles-permissions.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.crmassur.fr/img/logiciel-courtier-fiche-contrat-assurance.webp</image:loc></image:image>
+  </url>
+</urlset>
